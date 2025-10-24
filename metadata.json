@@ -1,0 +1,5 @@
+{
+  "name": "Personal File Manager",
+  "description": "A modern, responsive file management system with features like drag-and-drop uploads, file previews, multi-select, context menus, and a secure backup system, designed to work with a PHP/MySQL backend on shared hosting.",
+  "requestFramePermissions": []
+}
